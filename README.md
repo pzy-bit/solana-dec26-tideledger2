@@ -1,8 +1,8 @@
 # solana-dec26-tideledger
 
 [![make.fun · u-anhtan7d123-hourly-solana-trading-bb48c7e2](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
-[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/pzy-bit/solana-dec26-tideledger/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
-[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/pzy-bit/solana-dec26-tideledger/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/pzy-bit/solana-dec26-tideledger2/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/pzy-bit/solana-dec26-tideledger2/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
 
 Tideledger is a deterministic slow-rotation hourly book for the solana-bars-1h replay.
 
